@@ -1,0 +1,23 @@
+﻿@model apimcv.Models.Root
+@{
+    ViewData["Title"] = "home page";
+}
+
+<div class="players-container">
+
+@foreach (var item in Model.player)
+{
+    <div class="player-card">
+
+        <img src="@item.strThumb" />
+
+        <div class="player-info">
+            <h2>@item.strPlayer</h2>
+            <p>@item.strNationality</p>
+            <p>@item.strPosition</p>
+        </div>
+
+    </div>
+}
+
+</div>
